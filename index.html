@@ -7,9 +7,9 @@
     <title>도원건축 | 프리미엄 단독주택 설계 및 시공</title>
     <meta name="description" content="단독주택 설계 및 시공을 전문으로 하는 도원건축입니다. 고급스러운 디자인과 노하우로 당신만의 공간을 창조합니다.">
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts: Noto Sans KR -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
-        rel="stylesheet">
+    <!-- Pretendard Variable Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <!-- Font Awesome for Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -39,8 +39,10 @@
         </div>
         <div class="hero-overlay"></div>
         <div class="hero-content fade-in-up">
-            <h1 class="hero-title">직접설계<br>직접시공</h1>
-            <p class="hero-subtitle">가장 완벽한 설계 및 시공 onestop service, 도원건축</p>
+            <div class="hero-rotator" aria-live="polite">
+                <h1 class="hero-title hero-slide active"><span class="hero-accent">30년 경력</span>으로 완성하는<br>직접설계 · 직접시공</h1>
+                <p class="hero-title hero-slide">설계부터 완공까지,<br>품격을 짓는 <span class="hero-accent">전문 설계·시공</span></p>
+            </div>
             <a href="#about" class="btn btn-primary">자세히 보기</a>
         </div>
         <div class="scroll-indicator">
@@ -102,12 +104,66 @@
     <section id="portfolio" class="portfolio-section">
         <div class="container">
             <div class="section-header scroll-reveal">
-                <h2 class="section-title">시공사진</h2>
+                <h2 class="section-title">설계 및 시공현장</h2>
                 <div class="title-line center"></div>
-                <p class="section-subtitle">도원건축이 직접 시공한 현장의 생생한 모습을 확인하세요.</p>
+                <p class="section-subtitle">도원건축이 직접 설계하고 시공한 현장의 생생한 모습을 확인하세요.</p>
             </div>
 
             <div class="gallery">
+                <div class="gallery-item scroll-reveal delay-1">
+                    <img src="images/project_brick_house.png" alt="적벽돌 모던 단독주택 투시도">
+                    <div class="item-overlay">
+                        <div class="item-content">
+                            <h3>적벽돌 모던 단독주택</h3>
+                            <p>설계 투시도 · 징크 지붕 & 야외 테라스</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal delay-2">
+                    <img src="images/project_timber_house.jpg" alt="목구조 전원주택 투시도">
+                    <div class="item-overlay">
+                        <div class="item-content">
+                            <h3>목구조 전원주택</h3>
+                            <p>설계 투시도 · 스페니쉬 기와 & 필로티</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal delay-3">
+                    <img src="images/project_camping_resort.png" alt="카라반 캠핑장 단지 조감도">
+                    <div class="item-overlay">
+                        <div class="item-content">
+                            <h3>카라반 캠핑장 단지</h3>
+                            <p>단지 배치 조감도 · 수영장 & 레저 시설</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal delay-1">
+                    <img src="images/project_site_brick.jpg" alt="단독주택 신축 현장">
+                    <div class="item-overlay">
+                        <div class="item-content">
+                            <h3>단독주택 신축 현장</h3>
+                            <p>적벽돌 포인트 외관 시공</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal delay-2">
+                    <img src="images/rendering_modern_house_1.jpg" alt="시공현장 투시도 1">
+                    <div class="item-overlay">
+                        <div class="item-content">
+                            <h3>현대식 주택</h3>
+                            <p>모던 스타일 건축 투시도</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal delay-3">
+                    <img src="images/rendering_modern_house_2.jpg" alt="시공현장 투시도 2">
+                    <div class="item-overlay">
+                        <div class="item-content">
+                            <h3>고급 단독주택 완공</h3>
+                            <p>모던 하우스 전경 투시도</p>
+                        </div>
+                    </div>
+                </div>
                 <div class="gallery-item scroll-reveal delay-1">
                     <img src="images/media__1771562978756.jpg" alt="시공현장 1" class="enhance-img">
                     <div class="item-overlay">
@@ -127,38 +183,11 @@
                     </div>
                 </div>
                 <div class="gallery-item scroll-reveal delay-3">
-                    <img src="images/media__1771562984321.jpg" alt="시공현장 3" class="enhance-img">
-                    <div class="item-overlay">
-                        <div class="item-content">
-                            <h3>단독주택 시공 모습</h3>
-                            <p>겨울철 현장 전경</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="gallery-item scroll-reveal delay-4">
-                    <img src="images/media__1771562987350.jpg" alt="시공현장 4" class="enhance-img">
+                    <img src="images/rendering_seokmodo_house.jpg" alt="석모도 단독주택 투시도">
                     <div class="item-overlay">
                         <div class="item-content">
                             <h3>석모도 단독주택</h3>
-                            <p>겨울현장 진행중</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="gallery-item scroll-reveal delay-1">
-                    <img src="images/media__1771562989738.jpg" alt="시공현장 5" class="enhance-img">
-                    <div class="item-overlay">
-                        <div class="item-content">
-                            <h3>현대식 주택</h3>
-                            <p>모던 스타일 건축</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="gallery-item scroll-reveal delay-2">
-                    <img src="images/media__1771563568386.jpg" alt="시공현장 6" class="enhance-img">
-                    <div class="item-overlay">
-                        <div class="item-content">
-                            <h3>고급 단독주택 완공</h3>
-                            <p>모던 하우스 전경</p>
+                            <p>모던 박공 단독주택 투시도</p>
                         </div>
                     </div>
                 </div>

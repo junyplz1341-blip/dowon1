@@ -28,7 +28,7 @@ html {
 }
 
 body {
-    font-family: 'Noto Sans KR', sans-serif;
+    font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: var(--bg-dark);
     color: var(--text-main);
     line-height: 1.6;
@@ -250,10 +250,44 @@ h1, h2, h3, h4 {
 }
 
 .hero-title {
-    font-size: 4.5rem;
+    font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+    font-weight: 300;
+    font-size: 3.8rem;
+    line-height: 1.32;
+    letter-spacing: -0.04em;
+    color: var(--text-main);
     margin-bottom: 20px;
-    letter-spacing: -2px;
+    letter-spacing: -0.04em;
     text-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+.hero-rotator {
+    display: grid;
+    place-items: center;
+    margin-bottom: 40px;
+}
+
+.hero-rotator .hero-title {
+    margin-bottom: 0;
+}
+
+.hero-slide {
+    grid-area: 1 / 1;
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    pointer-events: none;
+}
+
+.hero-slide.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.hero-accent {
+    color: var(--accent);
+    font-weight: 600;
 }
 
 .hero-subtitle {
@@ -440,7 +474,7 @@ h1, h2, h3, h4 {
 
 .gallery {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
@@ -698,9 +732,10 @@ h1, h2, h3, h4 {
    Responsive Media Queries
    ========================================= */
 @media (max-width: 1024px) {
-    .hero-title { font-size: 3.5rem; }
+    .hero-title { font-size: 3rem; }
     .section-container { gap: 40px; }
     .process-grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
     .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
@@ -723,7 +758,7 @@ h1, h2, h3, h4 {
     }
     .menu-toggle { display: block; z-index: 1001; }
     
-    .hero-title { font-size: 2.5rem; }
+    .hero-title { font-size: 1.9rem; }
     .section-container { display: flex; flex-direction: column; }
     
     .gallery { grid-template-columns: 1fr; }
